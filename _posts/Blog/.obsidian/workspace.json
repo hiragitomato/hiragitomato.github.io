@@ -99,7 +99,7 @@
               "state": {
                 "file": "2026-07-10-oh.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "2026-07-10-oh"
@@ -163,7 +163,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8fbc1dd4528c4e0a",
